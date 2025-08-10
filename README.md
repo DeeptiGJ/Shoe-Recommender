@@ -1,4 +1,4 @@
-# AnalogDots-Recommender
+# Shoe-Recommender
 
 ## Project Objective
 
@@ -47,8 +47,8 @@ The `data/` directory contains CSV files that simulate the required data. This w
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/your-username/AnalogDots_Competency_Assessment.git](https://github.com/your-username/AnalogDots_Competency_Assessment.git)
-    cd AnalogDots_Competency_Assessment
+    git clone [https://github.com/your-username/Shoe-Recommender.git](https://github.com/your-username/Shoe-Recommender.git)
+    cd Shoe-Recommender
     ```
 
 2.  **Set up a virtual environment and install dependencies:**
