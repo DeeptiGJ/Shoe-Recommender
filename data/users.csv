@@ -1,0 +1,6 @@
+user_id,username,email,age,gender,typical_shoe_usage
+1,user_1,user_1@example.com,25,Male,casual
+2,user_2,user_2@example.com,34,Female,sports
+3,user_3,user_3@example.com,41,Male,formal
+4,user_4,user_4@example.com,29,Female,casual
+5,user_5,user_5@example.com,55,Male,sports

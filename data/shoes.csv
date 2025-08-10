@@ -1,0 +1,11 @@
+shoe_id,brand,model,type,material,color,size_eu,care_requirements,durability_score
+1,Nike,Air Max 90,running,synthetic,white,42,bi-weekly deep clean,6
+2,Adidas,Stan Smith,sneakers,leather,white,40,monthly polish,8
+3,Puma,Suede Classic,sneakers,suede,black,43,daily wipe,7
+4,New Balance,574,running,synthetic,grey,44,bi-weekly deep clean,6
+5,Vans,Old Skool,sneakers,canvas,red,39,bi-weekly deep clean,5
+6,Converse,Chuck Taylor,sneakers,canvas,black,41,bi-weekly deep clean,5
+7,Adidas,Ultraboost 21,running,synthetic,black,45,bi-weekly deep clean,7
+8,New Balance,990v5,running,suede,grey,46,daily wipe,8
+9,Nike,Air Force 1,sneakers,leather,white,42,monthly polish,9
+10,Puma,Future Rider,sneakers,synthetic,blue,40,daily wipe,6
